@@ -43,7 +43,7 @@ For automatic startup on login, install as a launchd service (see below).
 
 ### 3. Hammerspoon
 
-The Hammerspoon config (`browser-tab-store.lua`) connects to the relay automatically on startup. Hotkey is bound in `apps.lua` — default is `F13` → `u`.
+The Hammerspoon config (`browser-tab-store.lua`) connects to the relay automatically on startup. Tab switching is exposed via `switcher.lua`, which combines browser tabs and projects into a single fuzzy chooser — bound to F18 by default.
 
 ## launchd (auto-start relay on login)
 
